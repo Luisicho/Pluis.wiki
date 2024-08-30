@@ -20,5 +20,5 @@ Se creo un proyecto nuevo luego de probar todas estas soluciones, sin embargo, s
 ### Solucion
 La solucion fue crear de cero el proyecto de react con la condicion de crear la carpeta `npm` en `C:\Users\{user}\AppData\Roaming` antes de ejecutar el comando 
 ```sh
-npx create-react-app@latest
+npx create-react-app@latest {app-name}
 ```
