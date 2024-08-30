@@ -5,7 +5,11 @@ Welcome to the Pluis wiki!
 En el desarrollo de la app se paso por varios problemas uno de ellos el siguiente
 
 ## Error:0308010C
-Este error ocurrio al intentar correr por primera vez la aplicacion React, se investigo en internet cual era la posible falla donde se encontro que era falla de una paqueteria llamada OpenSSL, algunas soluciones eran desde reinstalar react, actualizar esa paqueteria, cambiar versión de node y npm.
+Este error ocurrio al intentar correr por primera vez la aplicacion React, se investigo en internet cual era la posible falla donde se encontro que era falla de una paqueteria llamada OpenSSL. 
+Algunas soluciones eran desde: 
+- Reinstalar react
+- Actualizar esa paqueteria (OpenSSL)
+- Cambiar versión de node y npm por una mas antigua o estable.
 
 ![Error React](https://imgur.com/wgWDhZa.png)
 
